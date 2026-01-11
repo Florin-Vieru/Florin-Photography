@@ -1,0 +1,285 @@
+body {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+/*--------------------*/
+
+header {
+    height: 100vh;
+    width: 100%;
+    background-image: url(florin.foto.JPG.jpeg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+header h1 {
+    top: 25%;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+
+}
+
+header h2 {
+    top: 35%;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+
+}
+
+header .btn-portfolio {
+    top: 45%;
+    color: #000;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+    font-size: 25px;
+    padding: 10px 25px;
+    transition: all 0.3s ease;
+    
+}
+
+header h1, header h2, header .btn-portfolio {
+    position: absolute;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+}
+
+nav {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    z-index: 10;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+
+.nav-links a {
+    text-decoration: none;
+    color: rgba(0, 0, 0);
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #979484;
+}
+
+header .btn-portfolio:hover {
+    background-color: rgba(255, 255, 255, 1);
+    transition: all 0.3s ease;
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+
+/*--------------------*/
+#portfolio {
+    background-color: #111;
+    padding: 120px 8vw;
+}
+
+#portfolio h2 {
+    color: #eaeaea;
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 80px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    margin-bottom: 120px;
+}
+
+.portfolio-grid img,
+.portfolio-wide img {
+    width: 100%;
+    display: block;
+}
+
+.portfolio-wide {
+    margin-bottom: 120px;
+}
+
+.portfolio-grid img {
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-grid img:hover {
+    opacity: 0.85;
+}
+
+/*--------------------*/
+
+.highlight {
+    height: 80vh;
+    background-image: url("IMG_0729.JPG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.highlight::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.highlight-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+
+.highlight-content h2 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.highlight-content p {
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+/*--------------------*/
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 8vh;
+    background-color: #111;
+    color: #eaeaea;
+    gap: 60px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2{
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/*--------------------*/
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 8vw;
+    background-color: #111;
+    color: #eaeaea;
+}
+
+.contact h2 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+}
+
+.btn-contact {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: rgba(230, 230, 230, 0.9);
+    transform: scale(1.05);
+}
+
+/*--------------------*/
+
+.footer {
+    background-color: #111;
+    color: #eaeaea;
+    padding: 40px 8vw;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.footer p {
+    margin: 0 0 15px 0;
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+.footer .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer .social-links a {
+    color: #eaeaea;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+    color: #979484;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
